@@ -2,7 +2,7 @@
 
 ## In this page you will learn how to use our GPS pacman game.
 
-# This project is a game with pacman.
+### This project is a game with pacman.
   the game-board is a satellite picture of the University Of Ariel, Israel.
 
 ![gameboard](https://user-images.githubusercontent.com/44787567/50399262-d447d400-0786-11e9-82c6-dfd149bb16a5.png)
