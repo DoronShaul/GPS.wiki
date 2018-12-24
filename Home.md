@@ -1,9 +1,31 @@
 ## Welcome to the GPS wiki!
 
 ## In this page you will learn how to use our GPS pacman game.
+
+# This project is a game with pacman.
+  the game-board is a satellite picture of the University Of Ariel, Israel.
+
+![gameboard](https://user-images.githubusercontent.com/44787567/50399262-d447d400-0786-11e9-82c6-dfd149bb16a5.png)
+
 ***
 ### **First step:** 
 First of all download our project to your computer, open Eclipse and start the game with the ![eclipse play](https://user-images.githubusercontent.com/44787567/50398170-2f28fd80-077e-11e9-9cf2-0d86df7e80bd.png) (play logo) on Eclipse.
  
 ### **Second step:** 
+Select in which mode you would like to play:
+1.  Load mode-if you have .csv file that contains the data required for the game.
+
+    select the "File" button on the menu bar and then click the "Load" button.
+
+      ![load](https://user-images.githubusercontent.com/44787567/50399012-c8f3a900-0784-11e9-8889-a2f922e83c31.png)
+2.  Select the "Options" button and then select "pacman"  ![pacman](https://user-images.githubusercontent.com/44787567/50399326-4ddfc200-0787-11e9-873d-6434478f167c.png)
+/"fruit"  ![fruit](https://user-images.githubusercontent.com/44787567/50399333-6059fb80-0787-11e9-9c27-64443f92497c.png) and place them on the game board.  
+
+      ![options](https://user-images.githubusercontent.com/44787567/50399368-96977b00-0787-11e9-9316-ceb11e2395f0.png)
+***
+
+
+
+ 
+
 
