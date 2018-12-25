@@ -23,6 +23,7 @@ The animation is used with one thread that controls the frequency of the pacman 
 ***
 ### **First step:** 
 First of all download our project to your computer, open Eclipse and start the game with the ![eclipse play](https://user-images.githubusercontent.com/44787567/50398170-2f28fd80-077e-11e9-9cf2-0d86df7e80bd.png) ('run file' logo) on Eclipse.
+ _notice you need to start the game by opening first the 'main' file the is located in the 'GUI' package._ 
  
 ### **Second step:** 
 Select in which mode you would like to play:
