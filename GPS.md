@@ -6,7 +6,7 @@ We are two students that study this second year of Computer Science and Mathemat
 
 ***
 
-There can be as many fruits and pacman as you'll like to =and our algorithm is based on the greedy algorithm.
+There can be as many fruits and pacman as you'll like to and our algorithm is based on the greedy algorithm.
 The closest fruit to any pacman is eaten and so on until there are no fruits left on the game board.
 the paths will finally be shown on the game board.
 
