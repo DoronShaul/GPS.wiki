@@ -22,6 +22,21 @@ Select in which mode you would like to play:
 /"fruit"  ![fruit](https://user-images.githubusercontent.com/44787567/50399333-6059fb80-0787-11e9-9c27-64443f92497c.png) and place them on the game board.  
 
       ![options](https://user-images.githubusercontent.com/44787567/50399368-96977b00-0787-11e9-9316-ceb11e2395f0.png)
+
+### **Third step:** 
+
+_Running the game:_ click 'options' --> 'run' and each pacman will eat the fruit in it's path.
+the game is animated and will show you in near-real time the paths and the movement. 
+
+
+![run](https://user-images.githubusercontent.com/44787567/50420295-416a7080-083e-11e9-9bc9-a105a426390b.png)
+
+
+* start flag  is the start point of the pacman. ![flag](https://user-images.githubusercontent.com/44787567/50423765-72f53300-0862-11e9-8f32-5a2e6ae399bb.png)
+
+* white dot is a fruit in the path that was eaten. ![dot](https://user-images.githubusercontent.com/44787567/50423775-95874c00-0862-11e9-888e-2aa992a3f157.png)
+
+
 ***
 
 
